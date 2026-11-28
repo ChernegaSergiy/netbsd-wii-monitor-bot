@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner-direct-single.svg)](https://stand-with-ukraine.pp.ua)
+
 # NetBSD Wii Status Monitor Telegram Bot
 
 [![Docker Image CI](https://github.com/ChernegaSergiy/netbsd-wii-monitor-bot/actions/workflows/docker-image.yml/badge.svg)](https://github.com/ChernegaSergiy/netbsd-wii-monitor-bot/actions/workflows/docker-image.yml)
